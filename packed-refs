@@ -1,0 +1,7 @@
+# pack-refs with: peeled fully-peeled sorted 
+dd6ce9cd1bef02a056e9ad6ba9dab48623de18c6 refs/remotes/origin/New-ShiphaPro
+0362063732be5413a1c487b181036b10f168ec9c refs/remotes/origin/cursor/am-liorer-l-application-clinique-6631
+f39ae388d0437adf99be1665010dd03af0b44694 refs/remotes/origin/cursor/correction-facturation-et-finances-37f2
+fcecb4f7eae656501215fe64576e0c35ecd49082 refs/remotes/origin/cursor/fix-consultation-form-field-errors-b8ee
+fa609df727687b89d4d173afa71976929a26643f refs/remotes/origin/cursor/fix-undefined-lignefacture-model-5a8b
+abb48e49623cc6b3fd95aa8b39296f314739e04a refs/remotes/origin/main
